@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+hun3d-2.1/
+conda/
+*.egg-info/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.out
+
+# ML / Model weights (CRITICAL)
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
+hy3dpaint/ckpt/
+
+# Generated outputs
+output/
+outputs/
+results/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
