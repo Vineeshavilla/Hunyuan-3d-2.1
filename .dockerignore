@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info
+dist/
+build/
+
+# Git
+.git/
+.gitignore
+
+# Large model files (will be downloaded in container)
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.onnx
+hy3dpaint/ckpt/
+
+# Generated outputs
+output/
+outputs/
+results/
+*.obj
+*.glb
+*.ply
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+env/
+.conda/
+hun3d-2.1/
+conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+gradio_cache/
+.cache/
+
+# Environment files
+.env

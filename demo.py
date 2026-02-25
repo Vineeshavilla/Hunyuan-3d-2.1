@@ -272,7 +272,7 @@ if args.output.lower().endswith('.obj'):
         if normals is not None and len(normals) == len(mesh.vertices):
             for n in normals:
                 f.write(f"vn {n[0]:.6f} {n[1]:.6f} {n[2]:.6f}\n")
-        
+    
         # Write faces - all in one group, no splitting
         # OBJ uses 1-based indexing
         for face in mesh.faces:
